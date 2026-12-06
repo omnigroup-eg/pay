@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pay Omni Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap">
+<style>
+/* VOICE: calm, exact, trustworthy, like a bank slip from a careful supplier.
+   IDEA: the payment box from the invoice, opened up on the phone.
+   PICTURE: the account card itself, big copyable numbers.
+   COLOUR and TYPE: white paper, TRI ink #231F20, TRI red #D91920 for the one action; DM Sans like the invoice.
+   LAYOUT: one column, phone first, logo, account card, InstaPay steps, receipt note. */
+:root{color-scheme:light;--bg:#f4f2f6;--card:#fff;--ink:#231F20;--mute:#5f566a;--line:#e2dce9;--red:#D91920;--soft:#f8f6fa;--ok:#15803d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'DM Sans',Arial,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:520px;margin:0 auto;padding:28px 16px 40px}
+h1,h2{margin:0;line-height:1.15;text-wrap:balance}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}
+.top svg{width:128px;height:auto;display:block}
+.top small{color:var(--mute);font-size:13px;text-align:right}
+.lead h1{font-size:32px;font-weight:600}
+.lead p{margin:6px 0 20px;color:var(--mute)}
+</style>
+<header class="top">
+<svg viewBox="240.488 30.004 116.746 44.082" role="img" aria-label="TRI Dental Implants">
+<path fill="#231F20" d="M 317.007812 41.984375 L 306.886719 41.984375 L 306.886719 68.253906 L 300.773438 68.253906 L 300.773438 41.984375 L 290.652344 41.984375 L 290.652344 36.585938 L 317.007812 36.585938 Z"/>
+<path fill="#231F20" d="M 327.332031 52.242188 L 335.046875 52.242188 C 335.613281 52.242188 336.140625 52.105469 336.632812 51.839844 C 337.121094 51.574219 337.546875 51.210938 337.902344 50.746094 C 338.257812 50.285156 338.542969 49.742188 338.75 49.117188 C 338.957031 48.496094 339.0625 47.824219 339.0625 47.113281 C 339.0625 46.367188 338.941406 45.683594 338.703125 45.058594 C 338.46875 44.4375 338.148438 43.894531 337.746094 43.429688 C 337.34375 42.972656 336.882812 42.613281 336.363281 42.363281 C 335.84375 42.109375 335.316406 41.984375 334.78125 41.984375 L 327.332031 41.984375 Z M 321.175781 68.253906 L 321.175781 36.585938 L 335.179688 36.585938 C 336.636719 36.585938 337.984375 36.890625 339.21875 37.5 C 340.453125 38.109375 341.515625 38.914062 342.40625 39.910156 C 343.296875 40.90625 343.996094 42.035156 344.503906 43.300781 C 345.007812 44.5625 345.261719 45.832031 345.261719 47.113281 C 345.261719 49.164062 344.75 51.03125 343.722656 52.710938 C 342.699219 54.390625 341.308594 55.601562 339.550781 56.34375 L 346.777344 68.253906 L 339.867188 68.253906 L 333.398438 57.636719 L 327.332031 57.636719 L 327.332031 68.253906 Z"/>
+<path fill="#231F20" d="M 351.078125 36.585938 L 357.234375 36.585938 L 357.234375 68.253906 L 351.078125 68.253906 Z"/>
+<path fill="#D91920" d="M 265.867188 49.125 L 271.535156 49.125 L 283.390625 37.265625 C 284.964844 35.695312 284.964844 33.148438 283.390625 31.574219 C 281.820312 30.003906 279.273438 30.003906 277.703125 31.574219 L 265.867188 43.410156 Z"/>
+<path fill="#D91920" d="M 253.917969 49.125 L 259.578125 49.125 L 259.578125 43.402344 L 247.753906 31.574219 C 246.179688 30.003906 243.632812 30.003906 242.0625 31.574219 C 240.488281 33.148438 240.488281 35.695312 242.0625 37.265625 Z"/>
+<path fill="#D91920" d="M 271.585938 55.410156 L 265.867188 55.410156 L 265.867188 61.070312 L 277.703125 72.90625 C 278.488281 73.695312 279.515625 74.085938 280.546875 74.085938 C 281.578125 74.085938 282.605469 73.695312 283.390625 72.90625 C 284.964844 71.335938 284.964844 68.789062 283.390625 67.21875 Z"/>
+<path fill="#D91920" d="M 259.578125 55.410156 L 253.867188 55.410156 L 242.0625 67.21875 C 240.488281 68.789062 240.488281 71.335938 242.0625 72.90625 C 242.847656 73.695312 243.875 74.085938 244.90625 74.085938 C 245.9375 74.085938 246.964844 73.695312 247.75 72.90625 L 259.578125 61.078125 Z"/>
+</svg>
+<small>OMNI GROUP<br>Nasr City, Cairo</small>
+</header>
+<section class="lead">
+<h1>Pay your invoice</h1>
+<p>Transfer the balance due to our company account by bank transfer or InstaPay.</p>
+</section>
+
+<style>
+.inv{display:none;margin:0 0 16px;padding:14px 18px;border-radius:14px;background:#231F20;color:#fff}
+.inv.on{display:block}
+.inv .l{font-size:13px;color:#cfc8d6}
+.inv .r{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:2px}
+.inv .n{font-size:19px;font-weight:600;font-variant-numeric:tabular-nums}
+.inv .a{margin-top:10px;padding-top:10px;border-top:1px solid #4a4250;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.inv .a b{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}
+.inv .cp{background:#3a3340;border-color:#4a4250;color:#fff}
+</style>
+<section class="inv" id="inv" aria-label="Invoice to pay">
+<div class="l">Invoice</div>
+<div class="r"><span class="n" id="invNo"></span><button class="cp" type="button" id="invCopy">Copy</button></div>
+<div class="a" id="amtRow"><span class="l">Balance due</span><b id="amt"></b></div>
+</section>
+
+<style>
+.acct{padding:6px 18px}
+.bank{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.bank b{font-size:20px;font-weight:600}
+.bank span{font-size:13px;color:var(--mute);text-align:right}
+.row{padding:14px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.lbl{font-size:13px;color:var(--mute)}
+.val{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:2px}
+.num{font-size:19px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:.02em;overflow-wrap:anywhere}
+.name{font-size:16px;font-weight:500}
+.cp{flex:none;min-width:84px;height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--soft);color:var(--ink);font:500 15px 'DM Sans',Arial,sans-serif;cursor:pointer}
+.cp:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.cp.done{background:#e8f6ee;border-color:#bfe3cd;color:var(--ok)}
+.meta{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+</style>
+<section class="card acct" aria-label="Company bank account">
+<div class="bank"><b>Banque Misr</b><span>Current account · EGP</span></div>
+<div class="row">
+<div class="lbl">Account name</div>
+<div class="name">OMNI GROUP — Ahmed Nabil Ahmed Saleh &amp; Partner</div>
+</div>
+<div class="row">
+<div class="lbl">IBAN</div>
+<div class="val"><span class="num" id="iban">EG27 0002 0193 0193 0001 0000 2144 0</span><button class="cp" type="button" data-copy="EG270002019301930001000021440">Copy</button></div>
+</div>
+<div class="row">
+<div class="lbl">Account number</div>
+<div class="val"><span class="num">1930001000021440</span><button class="cp" type="button" data-copy="1930001000021440">Copy</button></div>
+</div>
+<div class="row meta">
+<div><div class="lbl">Bank</div><div>Banque Misr</div></div>
+<div><div class="lbl">Branch</div><div>193</div></div>
+<div><div class="lbl">Currency</div><div>EGP</div></div>
+</div>
+</section>
+
+<style>
+.steps{margin-top:18px;padding:18px}
+.steps h2{font-size:20px;font-weight:600;display:flex;align-items:center;gap:10px}
+.steps h2 i{width:10px;height:10px;border-radius:50%;background:var(--red);display:inline-block}
+.steps ol{margin:12px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:10px;padding:8px 0}
+.steps li::before{content:counter(s);width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;font-weight:600;display:grid;place-items:center}
+.note{margin-top:14px;padding:12px 14px;background:var(--soft);border-radius:10px;font-size:14px;color:var(--mute)}
+</style>
+<section class="card steps">
+<h2><i aria-hidden="true"></i>Paying with InstaPay</h2>
+<ol>
+<li><span>Tap <b>Copy</b> next to the IBAN above.</span></li>
+<li><span>Open the InstaPay app and choose <b>Send Money</b>.</span></li>
+<li><span>Choose <b>Bank Account / IBAN</b> and paste the IBAN.</span></li>
+<li><span>Check that the name shown is <b>OMNI GROUP</b>, enter the amount, then confirm.</span></li>
+</ol>
+<div class="note">InstaPay has a limit per transfer and per day set by your bank. For a large balance, send it in more than one transfer or use a regular bank transfer to the same IBAN.</div>
+</section>
+
+<style>
+.after{margin-top:18px;padding:18px}
+.after h2{font-size:20px;font-weight:600}
+.after p{margin:8px 0 14px;color:var(--mute)}
+.wa{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;border-radius:12px;background:var(--red);color:#fff;text-decoration:none;font-weight:600}
+.wa:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.phone{margin-top:8px;text-align:center;font-size:14px;color:var(--mute)}
+footer{margin-top:22px;text-align:center;font-size:13px;color:var(--mute)}
+</style>
+<section class="card after">
+<h2>After you pay</h2>
+<p>Write your invoice number in the transfer note, then send us the transfer receipt so we can confirm your payment.</p>
+<a class="wa" id="wa" href="https://wa.me/201103459173">Send receipt on WhatsApp</a>
+<div class="phone">+20 110 345 9173</div>
+</section>
+<footer>OMNI GROUP · 46 Mostafa El-Nahas St., 8th Floor, Nasr City, Cairo · omnigroup.eg</footer>
+
+</div>
+<script>
+{
+  const p = new URLSearchParams(location.search);
+  const inv = (p.get('inv') || '').trim();
+  const amtRaw = (p.get('amt') || '').replace(/[^0-9.]/g, '');
+  const okInv = /^[A-Za-z0-9\/-]{1,30}$/.test(inv);
+  const amt = amtRaw && isFinite(+amtRaw) ? Math.round(+amtRaw) : 0;
+  if (okInv) {
+    const money = amt ? 'EGP ' + amt.toLocaleString('en-US') : '';
+    document.getElementById('inv').classList.add('on');
+    document.getElementById('invNo').textContent = inv;
+    document.getElementById('invCopy').dataset.copy = inv;
+    document.getElementById('invCopy').classList.add('cp');
+    if (money) document.getElementById('amt').textContent = money;
+    else document.getElementById('amtRow').remove();
+    const msg = 'Payment for invoice ' + inv + (money ? ' - ' + money : '') + '. Transfer receipt attached.';
+    document.getElementById('wa').href = 'https://wa.me/201103459173?text=' + encodeURIComponent(msg);
+    document.title = 'Pay invoice ' + inv;
+  }
+}
+{
+  const fallback = (text) => {
+    const t = document.createElement('textarea');
+    t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    t.remove(); return ok;
+  };
+  for (const b of document.querySelectorAll('.cp')) {
+    b.addEventListener('click', async () => {
+      const text = b.dataset.copy;
+      let ok = false;
+      try { await navigator.clipboard.writeText(text); ok = true; } catch (e) { ok = fallback(text); }
+      b.textContent = ok ? 'Copied' : 'Select & copy';
+      b.classList.toggle('done', ok);
+      setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('done'); }, 2000);
+    });
+  }
+}
+</script>
+</body>
+</html>
