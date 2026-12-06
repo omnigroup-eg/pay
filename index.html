@@ -49,6 +49,22 @@ h1,h2{margin:0;line-height:1.15;text-wrap:balance}
 </section>
 
 <style>
+.inv{display:none;margin:0 0 16px;padding:14px 18px;border-radius:14px;background:#231F20;color:#fff}
+.inv.on{display:block}
+.inv .l{font-size:13px;color:#cfc8d6}
+.inv .r{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:2px}
+.inv .n{font-size:19px;font-weight:600;font-variant-numeric:tabular-nums}
+.inv .a{margin-top:10px;padding-top:10px;border-top:1px solid #4a4250;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.inv .a b{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}
+.inv .cp{background:#3a3340;border-color:#4a4250;color:#fff}
+</style>
+<section class="inv" id="inv" aria-label="Invoice to pay">
+<div class="l">Invoice</div>
+<div class="r"><span class="n" id="invNo"></span><button class="cp" type="button" id="invCopy">Copy</button></div>
+<div class="a" id="amtRow"><span class="l">Balance due</span><b id="amt"></b></div>
+</section>
+
+<style>
 .acct{padding:6px 18px}
 .bank{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
 .bank b{font-size:20px;font-weight:600}
@@ -117,13 +133,32 @@ footer{margin-top:22px;text-align:center;font-size:13px;color:var(--mute)}
 <section class="card after">
 <h2>After you pay</h2>
 <p>Write your invoice number in the transfer note, then send us the transfer receipt so we can confirm your payment.</p>
-<a class="wa" href="https://wa.me/201103459173">Send receipt on WhatsApp</a>
+<a class="wa" id="wa" href="https://wa.me/201103459173">Send receipt on WhatsApp</a>
 <div class="phone">+20 110 345 9173</div>
 </section>
 <footer>OMNI GROUP · 46 Mostafa El-Nahas St., 8th Floor, Nasr City, Cairo · omnigroup.eg</footer>
 
 </div>
 <script>
+{
+  const p = new URLSearchParams(location.search);
+  const inv = (p.get('inv') || '').trim();
+  const amtRaw = (p.get('amt') || '').replace(/[^0-9.]/g, '');
+  const okInv = /^[A-Za-z0-9\/-]{1,30}$/.test(inv);
+  const amt = amtRaw && isFinite(+amtRaw) ? Math.round(+amtRaw) : 0;
+  if (okInv) {
+    const money = amt ? 'EGP ' + amt.toLocaleString('en-US') : '';
+    document.getElementById('inv').classList.add('on');
+    document.getElementById('invNo').textContent = inv;
+    document.getElementById('invCopy').dataset.copy = inv;
+    document.getElementById('invCopy').classList.add('cp');
+    if (money) document.getElementById('amt').textContent = money;
+    else document.getElementById('amtRow').remove();
+    const msg = 'Payment for invoice ' + inv + (money ? ' - ' + money : '') + '. Transfer receipt attached.';
+    document.getElementById('wa').href = 'https://wa.me/201103459173?text=' + encodeURIComponent(msg);
+    document.title = 'Pay invoice ' + inv;
+  }
+}
 {
   const fallback = (text) => {
     const t = document.createElement('textarea');
